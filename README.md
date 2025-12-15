@@ -5,7 +5,7 @@ A Go-based HTTP gateway providing REST API access to the Züs decentralized stor
 ## Features
 
 - **Language Agnostic**: Integrate Züs storage from JavaScript, Python, Ruby, or any language with HTTP support
-- **Reliable**: Built on the stable Züs Go SDK
+- **Reliable**: Built on the stable Züs [gosdk](https://github.com/0chain/gosdk)
 - **Secure**: Credentials managed server-side, never exposed to clients
 - **Simple REST API**: Easy-to-use HTTP endpoints for storage operations
 
