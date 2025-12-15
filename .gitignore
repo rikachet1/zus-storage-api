@@ -1,0 +1,54 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Compiled Go binaries
+go_zus_blog
+go_zus_microservice
+go_zus_microservice_v1_20_5
+main
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# Configuration files with sensitive data
+config.json
+!config.example.yaml
+
+# Züs wallet and data directories
+.zcn/
+
+# Downloaded/uploaded test files
+downloaded.txt
+downloaded_file.txt
+*.webp
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.local
