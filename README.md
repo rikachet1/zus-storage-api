@@ -48,8 +48,8 @@ Downloads a file from the Züs network using an auth ticket.
 ## Prerequisites
 
 - Go 1.23.4 or higher
-- Züs wallet (create one at [Züs Network](https://zus.network))
-- Züs allocation ID
+- Züs wallet (create one at using [zwalletcli](https://github.com/0chain/zwalletcli)
+- Züs allocation ID (create one using [zboxcli](https://github.com/0chain/zboxcli)
 
 ## Setup
 
